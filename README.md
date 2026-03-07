@@ -119,23 +119,23 @@ This allows analysts to perform targeted threat investigations without modifying
 
 ## Project Files
 
-`queries.txt` – SPL queries used for threat hunting  
-`macros.txt` – Dashboard filtering macro documentation  
-`dashboard.xml` – Exported Splunk dashboard configuration  
+`queries.txt` – SPL queries used for threat hunting
+
+`macros.txt` – Dashboard filtering macro documentation
+
+`dashboard.xml` – Exported Splunk dashboard configuration
+
 `screenshots/` – Annotated dashboard and query screenshots  
 
 ---
 
 ## Screenshots
 
-### `dashboard-annoted.png`
-Annotated screenshot showing dashboard filters, activity table, and investigation workflow.
+`dashboard-annoted.png` - Annotated screenshot showing dashboard filters, activity table, and investigation workflow
 
-### `spl-query.png`
-Shows the SPL query used to analyze network traffic and identify suspicious IP activity.
+`spl-query.png` - Shows the SPL query used to analyze network traffic and identify suspicious IP activity
 
-### `investigation-results.png`
-Displays IP addresses sorted by event frequency to highlight potentially suspicious systems.
+`investigation-results.png` - Displays IP addresses sorted by event frequency to highlight potentially suspicious systems
 
 ---
 
@@ -148,6 +148,7 @@ This project uses the BOTSv3 simulated dataset. No real production systems were 
 ## Author
 
 Syed Naser
+
 Cybersecurity Portfolio Project  
 Splunk SIEM Threat Hunting Lab
 
