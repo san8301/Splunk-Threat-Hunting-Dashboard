@@ -1,0 +1,19 @@
+Query Name: Base Threat Hunting Query
+
+index=botsv3 earliest=0 sourcetype="stream:ip" (src_mac=* AND dest_mac=*)
+| stats latest(_time) as _time count by src_ip src_mac
+| sort - count
+| iplocation src_ip
+| search Country=*
+| head 10
+| table _time src_ip src_mac count Country
+
+
+Query Name: Dashboard Tokenized Query
+
+index=botsv3 earliest=0 sourcetype="stream:ip" (src_mac=$mac_token$ AND dest_mac=*) src_ip=$ip_token$
+| stats latest(_time) as _time count by src_ip src_mac
+| sort - count
+| iplocation src_ip
+| search Country="$country_token$" AND count > $count_token$
+| table _time src_ip src_mac count Country
