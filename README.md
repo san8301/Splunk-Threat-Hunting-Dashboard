@@ -104,6 +104,16 @@ This allows analysts to perform targeted threat investigations without modifying
 
 ---
 
+## Investigation Result
+
+The analysis identified a device generating significantly higher activity than others in the dataset. By filtering for devices with activity counts greater than 100 and limiting the results to the top 10 using the `head 10` command, a device with the IP address **104.128.69.207** and MAC address **06:E3:CC:18:AA:33** was identified with a total activity count of **210**.
+
+The activity was observed at approximately **2:48 PM on August 20, 2018** within the dataset. Using the `iplocation` command in Splunk, the IP address was enriched with geographic information and was found to originate from the **United States**. The unusually high number of events associated with this device made it stand out as potentially suspicious and a candidate for further investigation.
+
+While the BOTSv3 dataset is simulated, this analysis demonstrates how security analysts can use Splunk dashboards and SPL queries to quickly identify abnormal network activity and prioritize devices that may require deeper investigation.
+
+---
+
 ## Skills Demonstrated
 
 • SIEM log analysis  
