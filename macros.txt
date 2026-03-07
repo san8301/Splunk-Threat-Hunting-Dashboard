@@ -1,0 +1,9 @@
+Macro Name: top_10_source_ip
+
+Purpose:
+
+Supports dynamic threat hunting by allowing dashboard input tokens to filter IP address, MAC address, country, and activity frequency.
+
+Used In:
+
+Splunk threat hunting dashboard for BOTSv3 dataset analysis.
